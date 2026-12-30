@@ -32,12 +32,6 @@
   color: var(--color-text-strong);
 }
 
-.name:focus-visible,
-.delete:focus-visible {
-  outline: var(--focus-ring);
-  outline-offset: var(--focus-ring-offset);
-}
-
 .title {
   min-width: 0;
   font-weight: var(--font-weight-semibold);
@@ -69,4 +63,10 @@
 
 .delete:hover {
   color: var(--color-error);
+}
+
+.name:focus-visible,
+.delete:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-ring-offset);
 }

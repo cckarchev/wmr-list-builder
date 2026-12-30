@@ -33,10 +33,6 @@
     color var(--duration-fast);
 }
 
-.step:hover:not(:disabled) {
-  background: var(--color-secondary-tint);
-}
-
 .step:disabled {
   color: var(--color-disabled);
   cursor: not-allowed;
@@ -45,6 +41,10 @@
 .step:focus-visible {
   outline: var(--focus-ring);
   outline-offset: var(--focus-ring-offset);
+}
+
+.step:hover:not(:disabled) {
+  background: var(--color-secondary-tint);
 }
 
 .value {

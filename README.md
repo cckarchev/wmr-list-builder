@@ -64,6 +64,7 @@ Army data lives in `src/data/armies/*.json` and is imported at build time via Vi
 
 The roster header groups the list-management controls. **Save** and **Load** sit inline;
 the rest (share link, copy as text, print, reset) live under the **More** overflow menu.
+
 - **Save / Load** keep named lists per army in `localStorage`, so you can come back to a
   build later.
 - **Share link** encodes the whole list into a compact `?list=` query parameter (a

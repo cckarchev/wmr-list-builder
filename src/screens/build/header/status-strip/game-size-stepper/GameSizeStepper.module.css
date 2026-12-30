@@ -28,11 +28,6 @@
   padding: 0 var(--space-xs);
 }
 
-.input:focus-visible {
-  outline: var(--focus-ring);
-  outline-offset: var(--focus-ring-offset);
-}
-
 /* Sits between the −/+ buttons. Fixed width fits the largest game size
    ("2000") and keeps Chrome and Firefox in sync: Chrome ignores the size attr
    and reserves room for the spinner, which is also hidden below. */
@@ -56,4 +51,9 @@
 .input::-webkit-inner-spin-button {
   appearance: none;
   margin: 0;
+}
+
+.input:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-ring-offset);
 }

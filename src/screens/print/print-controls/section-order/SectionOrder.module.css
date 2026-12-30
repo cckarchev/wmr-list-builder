@@ -72,10 +72,6 @@
   border-left: var(--border-width-thin) solid var(--arrows-edge);
 }
 
-.arrow:hover:not(:disabled) {
-  background: var(--color-secondary-tint);
-}
-
 .arrow:disabled {
   color: var(--color-disabled);
   cursor: not-allowed;
@@ -84,4 +80,8 @@
 .arrow:focus-visible {
   outline: var(--focus-ring);
   outline-offset: var(--focus-ring-offset);
+}
+
+.arrow:hover:not(:disabled) {
+  background: var(--color-secondary-tint);
 }

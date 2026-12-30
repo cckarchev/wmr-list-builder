@@ -55,12 +55,6 @@
   }
 }
 
-.brand:focus-visible,
-.action:focus-visible {
-  outline: var(--focus-ring);
-  outline-offset: var(--focus-ring-offset);
-}
-
 /* Right-hand action chip: on Print, back to the army's roster. */
 .action {
   margin-left: auto;
@@ -80,6 +74,12 @@
 .action:hover {
   color: var(--color-accent);
   border-color: var(--color-border-accent);
+}
+
+.brand:focus-visible,
+.action:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-ring-offset);
 }
 
 /* The chevron points right by default; flip it into a back arrow. */

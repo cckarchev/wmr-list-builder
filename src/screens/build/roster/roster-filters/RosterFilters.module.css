@@ -41,20 +41,6 @@
   color: var(--color-text-body);
 }
 
-.toggle:focus-visible,
-.chip:focus-visible {
-  outline: var(--focus-ring);
-  outline-offset: var(--focus-ring-offset);
-}
-
-/* Pressed toggles and chips share the accent treatment. */
-.toggle[aria-pressed="true"],
-.chip[aria-pressed="true"] {
-  background: var(--color-surface-accent-tint);
-  color: var(--color-accent);
-  border-color: var(--color-border-accent);
-}
-
 .caret {
   display: inline-flex;
   transition: transform var(--duration-fast);
@@ -94,6 +80,20 @@
   background: var(--color-bg-tint);
   color: var(--color-text-dim);
   border: var(--border-divider);
+}
+
+.toggle:focus-visible,
+.chip:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-ring-offset);
+}
+
+/* Pressed toggles and chips share the accent treatment. */
+.toggle[aria-pressed="true"],
+.chip[aria-pressed="true"] {
+  background: var(--color-surface-accent-tint);
+  color: var(--color-accent);
+  border-color: var(--color-border-accent);
 }
 
 .chip:hover {

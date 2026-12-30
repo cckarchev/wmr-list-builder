@@ -76,6 +76,20 @@
   font-size: var(--font-size-sm);
 }
 
+/* "Page per section" option: each section after the first starts a new page,
+   so the rule between sections has nothing left to separate. The forced break
+   only takes effect in print, but the preview reads it back to predict the
+   pages. */
+.document[data-page-per-section] .section {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.document[data-page-per-section] .section + .section {
+  break-before: page;
+}
+
 /* "Condensed" option: tighten the vertical spacing throughout for a more
    compact sheet. Applies to both the preview and the print output. */
 /* Only the gaps between sections, and not with "Page per section", which
@@ -120,20 +134,6 @@
 
   font-family: var(--font-body);
   font-size-adjust: var(--font-legible-size-adjust);
-}
-
-/* "Page per section" option: each section after the first starts a new page,
-   so the rule between sections has nothing left to separate. The forced break
-   only takes effect in print, but the preview reads it back to predict the
-   pages. */
-.document[data-page-per-section] .section {
-  margin-bottom: 0;
-  padding-bottom: 0;
-  border-bottom: none;
-}
-
-.document[data-page-per-section] .section + .section {
-  break-before: page;
 }
 
 @media print {
