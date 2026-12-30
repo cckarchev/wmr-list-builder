@@ -25,7 +25,7 @@ It is built as a standalone static site, linked from the club site and live at
 
 ## Commands
 
-Requires Node 24.21 or later (`.node-version`).
+Requires Node 26.15 or later (`.node-version`).
 
 | Command              | What it does                                        |
 | :------------------- | :-------------------------------------------------- |
